@@ -1,0 +1,559 @@
+canonical_identifier: bkk:krp/KR6d0203/v1
+canonical_location: https://kanripo.org/bkk/KR6d0203/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 得遇龍華修證懺儀
+  identifiers:
+    alt_id:
+    - X74n1488
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1488.xml
+    old_id: X74n1488
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0203_000.yaml, hash: 'sha256:293795ceefbb67a23d10848e43de1e14564fc84233f557612f7f3d2ae79e3bd9'}
+  - {seq: 1, filename: KR6d0203_001.yaml, hash: 'sha256:b9ccc2ddf5e6368176626998d4244424aab1a233d819e0a54b79e694b75be9dc'}
+  - {seq: 2, filename: KR6d0203_002.yaml, hash: 'sha256:7b7e0a52c0da389aff0159ffde85c605e6aed4e1c026d413172fceb5f6a74d6b'}
+  - {seq: 3, filename: KR6d0203_003.yaml, hash: 'sha256:7783e2f7003bf8d53c3168c9f2a48da21046ad9e4b1e42833bb54a2341c9fba2'}
+  - {seq: 4, filename: KR6d0203_004.yaml, hash: 'sha256:c375712bf9774c104457d0f9df5b9dcae2872eb1f9582dd9e31f629eae5da444'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0203_000.markers.yaml, hash: 'sha256:c281cbd551e340a366b5c640479182c30abd2e7cae52e77b7fe8c549c03250f4'}
+  - {seq: 1, role: markers, filename: assets/KR6d0203_001.markers.yaml, hash: 'sha256:10260f8f8f11b16cd4296725623b9ea5a7b206806c3736b52907943dddaf2db7'}
+  - {seq: 2, role: markers, filename: assets/KR6d0203_002.markers.yaml, hash: 'sha256:1244ad232edd5478daa0dedc5c08a2d072a9e74f7be7234162100227f4effb57'}
+  - {seq: 3, role: markers, filename: assets/KR6d0203_003.markers.yaml, hash: 'sha256:404094fa77a1b69f2b64e16531b239c12cfcb5b6abd534a563b5cf6c056583ce'}
+  - {seq: 4, role: markers, filename: assets/KR6d0203_004.markers.yaml, hash: 'sha256:0b2a5db5d9ac890f1be12fd996a668ae20d2d2a4288107e0cae5d10534aa92a4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0203_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1488-A 龍華懺儀序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4398
+  label: 得遇龍華修證懺儀卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 敘言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-mulu-2
+    span:
+    - body
+    - 322
+    - 322
+  label: 第一開發正信
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-mulu-3
+    span:
+    - body
+    - 2586
+    - 2586
+  label: 第二廣求良友
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-mulu-4
+    span:
+    - body
+    - 2971
+    - 2971
+  label: 第三嚴持戒律
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0203_X_001-mulu-5
+    span:
+    - body
+    - 3551
+    - 3551
+  label: 第四發菩提心
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0203_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 6479
+  label: 得遇龍華脩證懺儀卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0203_X_002-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 第五明結壇儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0203_X_002-mulu-2
+    span:
+    - body
+    - 860
+    - 860
+  label: 第六請禮三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0203_X_002-mulu-3
+    span:
+    - body
+    - 3585
+    - 3585
+  label: 第七懺悔往罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0203_X_002-mulu-4
+    span:
+    - body
+    - 6074
+    - 6074
+  label: 第八專誦法華
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 6933
+  label: 得遇龍華修證懺儀卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 第九三寶福田
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-2
+    span:
+    - body
+    - 1225
+    - 1225
+  label: 第十總觀兜率
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-3
+    span:
+    - body
+    - 1231
+    - 1231
+  label: 敘言
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-4
+    span:
+    - body
+    - 2046
+    - 2046
+  label: 初觀依報
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-5
+    span:
+    - body
+    - 2052
+    - 2052
+  label: 初正觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-6
+    span:
+    - body
+    - 4115
+    - 4115
+  label: 二結顯
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-7
+    span:
+    - body
+    - 4560
+    - 4560
+  label: 二觀正報
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-8
+    span:
+    - body
+    - 6021
+    - 6021
+  label: 三觀上生
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0203_X_003-mulu-9
+    span:
+    - body
+    - 6833
+    - 6833
+  label: 四稱名獲益
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 11672
+  label: 得遇龍華修證懺儀卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 第十一別觀龍華
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: 敘言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-3
+    span:
+    - body
+    - 462
+    - 462
+  label: 初辯異
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-4
+    span:
+    - body
+    - 534
+    - 534
+  label: 先辯身量之異
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-5
+    span:
+    - body
+    - 1160
+    - 1160
+  label: 次辯壽量之異
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-6
+    span:
+    - body
+    - 1343
+    - 1343
+  label: 次辯樹量之異
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-7
+    span:
+    - body
+    - 1510
+    - 1510
+  label: 次辯初會異
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-8
+    span:
+    - body
+    - 1841
+    - 1841
+  label: 第二正觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-9
+    span:
+    - body
+    - 1872
+    - 1872
+  label: 初觀同居
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-10
+    span:
+    - body
+    - 2300
+    - 2300
+  label: 初略示城郭
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-11
+    span:
+    - body
+    - 2756
+    - 2756
+  label: 二徧觀閻浮
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-12
+    span:
+    - body
+    - 2772
+    - 2772
+  label: 初觀世界
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-13
+    span:
+    - body
+    - 2988
+    - 2988
+  label: 次觀人民
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-14
+    span:
+    - body
+    - 3621
+    - 3621
+  label: 三觀國王
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-15
+    span:
+    - body
+    - 4141
+    - 4141
+  label: 二觀劣應身
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-16
+    span:
+    - body
+    - 4237
+    - 4237
+  label: 先觀父母
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-17
+    span:
+    - body
+    - 4338
+    - 4338
+  label: 次正觀佛身
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-18
+    span:
+    - body
+    - 4343
+    - 4343
+  label: 第一降兜率
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-19
+    span:
+    - body
+    - 4421
+    - 4421
+  label: 第二托胎　第三住胎
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-20
+    span:
+    - body
+    - 4435
+    - 4435
+  label: 第四出胎
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-21
+    span:
+    - body
+    - 4727
+    - 4727
+  label: 第五出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-22
+    span:
+    - body
+    - 4930
+    - 4930
+  label: 第六成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-23
+    span:
+    - body
+    - 5393
+    - 5393
+  label: 第七轉法輪
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-24
+    span:
+    - body
+    - 8077
+    - 8077
+  label: 第八入般涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-25
+    span:
+    - body
+    - 8200
+    - 8200
+  label: 結勸勤修
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-26
+    span:
+    - body
+    - 8893
+    - 8893
+  label: 第十二念一實相
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-27
+    span:
+    - body
+    - 9262
+    - 9262
+  label: 初正體
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-28
+    span:
+    - body
+    - 9750
+    - 9750
+  label: 二顯妙用
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0203_X_004-mulu-29
+    span:
+    - body
+    - 11145
+    - 11145
+  label: No. 1488-B 龍華懺儀跋語
+  type: mulu
+  level: 1
+hash: sha256:3896f71152539205fdac0040e055b580a5eb2aea17f3eb63df41003dfb1a6905
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

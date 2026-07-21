@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0203_000-X.yaml, hash: 'sha256:1296ea64e9ac0673ef4c4df737c97b0039a0a56ae3547c36a736b0a733b548cd'}
+  - {seq: 0, filename: KR6d0203_000-X.yaml, hash: 'sha256:f34504689a9080c27226b30387c79e790c2df57ee87d33f8aaeb995d825b0ab3'}
   - {seq: 1, filename: KR6d0203_001-X.yaml, hash: 'sha256:ab5c824b2c28d88cdf47af47846a5dd5607409a5250445031f762dabf31a3e10'}
   - {seq: 2, filename: KR6d0203_002-X.yaml, hash: 'sha256:52f149af8e6ef07429b3393af379aab544b99a1d4925c327c5bdc8d8158b7b25'}
   - {seq: 3, filename: KR6d0203_003-X.yaml, hash: 'sha256:5f6f71c7963dd7a142273600f9cbfdfb57c7ed430f4f75d0dc56a6745d6d2de0'}
   - {seq: 4, filename: KR6d0203_004-X.yaml, hash: 'sha256:0117f1cbae45104fccbd2f985169fe3a291f2a56617959ce414cafefbb4daae1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0203_000-X.markers.yaml, hash: 'sha256:12d02e319016b08385921cd1b8c21d4433eb5055444a6ac1b931ea301bfb2579'}
+  - {seq: 0, role: markers, filename: assets/KR6d0203_000-X.markers.yaml, hash: 'sha256:3f8861adb1809a9b228cd5b807a4aa69540d8b690d05816496b3427ceb2eb573'}
   - {seq: 1, role: markers, filename: assets/KR6d0203_001-X.markers.yaml, hash: 'sha256:720e975b103f90b5b5c746802d92fc9b148202261b5028869a3beefb43e1313a'}
   - {seq: 2, role: markers, filename: assets/KR6d0203_002-X.markers.yaml, hash: 'sha256:49ce83277958658655848b88b1355e5bee14c1a8c46a59a289e3d379a3ce5272'}
   - {seq: 3, role: markers, filename: assets/KR6d0203_003-X.markers.yaml, hash: 'sha256:5eebb17826d6e161308277dd6d8f21a77c940663724c0d07d7f5bb3f86e62e12'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0203_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1488-A 龍華懺儀序
@@ -551,4 +551,4 @@ table_of_contents:
   label: No. 1488-B 龍華懺儀跋語
   type: mulu
   level: 1
-hash: sha256:ab024ef743145e68bac4b63b6d997636e036b0c18c62467a6b941d099454cf79
+hash: sha256:3590381fcce353fb27d12680ecda4ef3a980b9efc0fcfc65df38af0ae78799ac

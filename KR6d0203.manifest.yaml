@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0203_000.yaml, hash: 'sha256:c6f7a104f0c739c72a852bb7688d4904da50e7143faed1e90bf2c3fb6376a3a3'}
+  - {seq: 0, filename: KR6d0203_000.yaml, hash: 'sha256:18a44f18b05d5f81f89778b807e4b0db5dcba59cd4aa745307cc83a995be57fb'}
   - {seq: 1, filename: KR6d0203_001.yaml, hash: 'sha256:e2b05b9332cfa3579485ce1147af60e3239c128403de338ec68e12e00ad15b0a'}
   - {seq: 2, filename: KR6d0203_002.yaml, hash: 'sha256:f45a702f0af3635e1ec2e529e1cea428f9cff7d0cc04d949a0ee68cf65739850'}
   - {seq: 3, filename: KR6d0203_003.yaml, hash: 'sha256:6c91dbdfed0c81d436452100ea34f796edda7c4352b3513a313f465a93fe1fb3'}
   - {seq: 4, filename: KR6d0203_004.yaml, hash: 'sha256:c3e9031a11e444c2f1145f6084e4ae1e6fdac71d84ce1c696cde5760f6f80c8e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0203_000.markers.yaml, hash: 'sha256:7183a57c14509b31c807c787b1b194aa549a7990498650cdeadb88f87666eae8'}
+  - {seq: 0, role: markers, filename: assets/KR6d0203_000.markers.yaml, hash: 'sha256:6fa69c60a190c771818e692ca3bc2d36bfca207c27d75e24834dc038a6f73354'}
   - {seq: 1, role: markers, filename: assets/KR6d0203_001.markers.yaml, hash: 'sha256:405ede989bf36541c651a611aee851c7502ce4b29ccf47035772f5a55674e2e6'}
   - {seq: 2, role: markers, filename: assets/KR6d0203_002.markers.yaml, hash: 'sha256:909bbf16d440efff95a6c9e3e7afba85afe5210089efd558da1920d0b90ab86a'}
   - {seq: 3, role: markers, filename: assets/KR6d0203_003.markers.yaml, hash: 'sha256:d95c493d79ba7d62baf2d1f9f89601ce3c5457bdd763bd60262ab1bac76713b6'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0203_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1488-A 龍華懺儀序
@@ -553,7 +553,7 @@ table_of_contents:
   label: No. 1488-B 龍華懺儀跋語
   type: mulu
   level: 1
-hash: sha256:8f44bd9b6e361078c7219d0150586e230020cd19671608e39e9edadf9b943230
+hash: sha256:4daa50d7005731e1865d880a612979137b0b22e978d85326fa5fb770043a8027
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
